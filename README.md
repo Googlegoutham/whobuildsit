@@ -1,49 +1,49 @@
 # whobuildsit
 
-**Find who builds it.**
+**Find who makes every part of your satellite.**
 
-[whobuildsit.com](https://whobuildsit.com) is a search index for space and defence hardware, and the companies that make it. You search by specification, material, process or certification, not by company name.
+[whobuildsit.com](https://whobuildsit.com) compares 1,700+ satellite and rocket parts from 330+ makers around the world by mass, power, price and other published figures. It is free and needs no account.
 
-## The problem
+## What you can do
 
-If you need a specific piece of space hardware made in India, there is no single place to look. The information sits in brochures, PDFs and company websites. Searching a company name only helps when you already know the company.
-
-whobuildsit flips that. You start from what you need, and it shows you who makes it.
-
-## What it does
-
-- **Parts with full specifications.** Each part has its own page with the specs listed, for example operating temperature and load capacity. Parts are marked "Confirmed" when the details are verified.
-- **Supplier coverage by category.** Propulsion, satellite platforms, satellite payloads, standard and commodity parts, materials and processes, test and integration, and ground segment.
-- **India supply map.** Which space-hardware parts have Indian suppliers, which do not, and the gaps buyers have confirmed. It is generated from the live index.
-
-## How to use it
-
-1. Open [whobuildsit.com](https://whobuildsit.com).
-2. Search by what you need: a specification, a material, a process or a certification.
-3. Open a part to see its specifications and the supplier behind it.
-4. Browse by category to see what is covered, or check the India supply map for gaps.
-
-## Example searches
-
-- A vacuum furnace rated to 1250 C
-- A thermal shock test chamber
-- Pinch valves in AISI 410
-- Suppliers for metal additive manufacturing, precision CNC machining or thermal vacuum testing
-
-## Categories covered
-
-| Category | Examples |
+| Task | Page |
 | --- | --- |
-| Propulsion | Thrust chamber assembly, turbopump, propellant feed system |
-| Satellite payloads | Optical imaging payload, radar payload (SAR) |
-| Standard and commodity parts | Fasteners, bearings, seals, connectors, cable and harness |
-| Materials and processes | Metal additive manufacturing, CNC machining, composites, coating, heat treatment |
-| Test, assembly and integration | Vibration and shock, thermal vacuum, EMI/EMC, metrology, cleanroom |
-| Ground segment | Ground station antennas and RF, ground support equipment |
+| Compare every model of one kind of part in one table | [Reaction wheels](https://whobuildsit.com/category/reaction-wheel), [star trackers](https://whobuildsit.com/category/star-tracker), [antennas](https://whobuildsit.com/category/antennas), [all parts](https://whobuildsit.com/browse) |
+| See what space hardware costs | [Published prices](https://whobuildsit.com/prices), [what a CubeSat costs](https://whobuildsit.com/guides/cubesat-cost), [CubeSat kits](https://whobuildsit.com/cubesat-kits) |
+| Add up mass and power for a CubeSat | [CubeSat planner](https://whobuildsit.com/cubesat-planner) |
+| Turn a CAD file or parts list into makers | [Match my design](https://whobuildsit.com/match). The file stays on your computer |
+| Find a hobby rocket motor | [Rocket motor finder](https://whobuildsit.com/rocket-motors) |
+| Follow open ISRO purchases | [ISRO tenders](https://whobuildsit.com/isro-tenders), with RSS and calendar |
+| List your company, free | [List your company](https://whobuildsit.com/list) |
 
-## Status
+## Use it from an AI assistant (MCP)
 
-Live at [whobuildsit.com](https://whobuildsit.com). This repository is the project overview. The source code is not published here.
+A hosted, read-only [Model Context Protocol](https://modelcontextprotocol.io) server. No key, no account.
+
+```
+https://whobuildsit.com/mcp
+```
+
+Claude Code:
+
+```bash
+claude mcp add --transport http whobuildsit https://whobuildsit.com/mcp
+```
+
+Then ask, for example, "compare reaction wheels under 500 g by momentum". [All 12 tools and setup for other assistants](https://whobuildsit.com/ai).
+
+[![whobuildsit MCP connector](https://glama.ai/mcp/connectors/com.whobuildsit/catalog/badges/score.svg)](https://glama.ai/mcp/connectors/com.whobuildsit/catalog)
+
+You can browse the tools and try them in your browser on [Glama](https://glama.ai/mcp/connectors/com.whobuildsit/catalog). It is also in the official MCP Registry as `com.whobuildsit/catalog`.
+
+## About the data
+
+- Figures come from NASA's Small Spacecraft Technology report, makers' own websites and datasheets, and makers themselves. [Sources](https://whobuildsit.com/sources).
+- **Confirmed** means the maker sent the data. Everything else is unverified, so check the datasheet before you design around a number.
+- Figures that contradict each other are left out, and the page says so.
+- Nobody can pay to rank higher.
+
+Found a mistake? [Tell us](https://whobuildsit.com/contact). This repository is the project overview; the source code is not published here.
 
 ## Author
 
